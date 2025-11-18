@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+        <p>Aquest és el primer paràgraf.</p>
+
+        <p>Aquest és el segon paràgraf.<br>
+        Aquest paràgraf conté un salt de línia.</p>
+    </body>
+</html>

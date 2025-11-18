@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .img {
+                display: block;      
+                margin-left: auto;   
+                margin-right: auto;
+                border-radius: 8px;
+            }
+
+            h1, h2{
+                font-family: Trebuchet, sans;
+                color: olive;
+                margin-left: 30px;
+            }
+
+            nav { 
+                color: red; 
+            }
+
+            ul{
+                list-style-type: disc;
+            }
+
+            ol {
+                list-style-type: upper-roman;
+            }
+            
+        </style>
+    </head>
+    <body>
+        <article>
+            <h1>Currículum Vitae</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="#home">Inici</a></li>
+                    <li><a href="#about">Sobre mi</a></li>
+                </ul>
+            </nav>    
+
+            <img src="foto.jpg" alt="Foto personal" width="150" class="img">
+
+            <h2>Informació Personal</h2>
+            <ul>
+                <li>Nom: Ricardo Monzonis</li>
+                <li>Adreça: Tavernes de la Valldigna</li>
+                <li>Telèfon: 111 111 111</li>
+            </ul>
+
+            <h2>Formació</h2>
+            <ol>
+                <li>ESO</li>
+                <li>Cicle XMR</li>
+            </ol>
+            <footer>
+                <p>&copy; 2025, Tots els drets reservats.</p>
+            </footer>
+        </article>
+    </body>
+</html>

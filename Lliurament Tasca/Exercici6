@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+
+        <a href="https://www.google.com" target="_blank">Obre Google en una nova pestanya</a>
+        <br><br>
+
+        <a href="mailto:exemple@gmail.com">Envia'm un correu</a>
+
+    </body>
+</html>

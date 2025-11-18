@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .hores{
+            background-color: aqua;
+        }
+        .dies{
+            background-color: orange;
+        }
+        .PRG{
+            background-color: rebeccapurple;
+        }
+        .BD{
+            background-color: red;
+        }
+        .SI{
+            background-color: tan;
+        }
+        .LMI{
+            background-color: hotpink;
+        }
+        .PI{
+            background-color: brown;
+        }
+        .Anglés{
+            background-color: khaki;
+        }
+        .EDD{
+            background-color: palegreen;
+        }
+        .IPO{
+            background-color: royalblue;
+        }        
+    </style>
+</head>
+<body>
+
+<h1>Horari del curs 2024-25</h1>
+
+<table borde="1" cellspacing="0" cellpadding="5">
+    <tr>
+        <th text-align="center" colspan="5">DAM-1</th>
+    </tr>
+   
+    <tr>
+        <td class="hores">Hora</td>
+        <td class="dies">Dilluns</td>
+        <td class="dies">Dimarts</td>
+        <td class="dies">Dimecres</td>
+        <td class="dies">Dijous</td>
+        <td class="dies">Divendres</td>
+    </tr>
+
+    <tr>
+        <td class="hores">8:00 - 8:55</td>
+        <td rowspan="2" class="LMI">LMI</td>
+        <td class="PI">PI</td>
+        <td rowspan="2" class="SI">SI</td>
+        <td class="SI">SI</td>
+        <td rowspan="2" class="PRG">PRG</td>
+    </tr>
+
+    <tr>
+        <td class="hores">8:55 - 9:50</td>
+        <td  class="Anglés">Anglés</td>
+        <td rowspan="2" class="PRG">PRG</td>
+    </tr>
+
+    <tr>
+        <td class="hores">9:50 - 10:45</td>
+        <td class="SI">SI</td>
+        <td class="EDD">EDD</td>
+        <td class="PRG">PRG</td>
+        <td class="BD">BD</td>
+    </tr>
+
+    <tr>
+        <td class="hores">10:45 - 11:15</td>
+        <td colspan="5" text-align="center">PATI</td>
+    </tr>
+
+    <tr class="hores">
+        <td>11:15 - 12:10</td>
+        <td class="SI">SI</td>
+        <td class="IPO">IPO II</td>
+        <td class="PRG">PRG</td>
+        <td class="BD">BD</td>
+        <td class="BD">BD</td>
+    </tr>
+
+    <tr>
+        <td class="hores">12:10 - 13:05</td>
+        <td rowspan="2" class="PRG">PRG</td>
+        <td rowspan="2" class="BD">BD</td>
+        <td class="Anglés">Anglés</td>
+        <td rowspan="2" class="IPO">IPO II</td>
+        <td rowspan="2" class="EDD">EDD</td>
+    </tr>
+
+    <tr>
+        <td class="hores">13:05 - 14:00</td>
+        <td class="LMI">LMI</td>
+    </tr>
+</table>
+
+</body>
+</html>

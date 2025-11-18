@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+
+        <h1>Currículum Vitae</h1>
+
+        <img src="foto.jpg" alt="200" width="150">
+
+        <h2>Informació Personal</h2>
+        <ul>
+            <li>Nom: Ricardo Monzonis</li>
+            <li>Adreça: Tavernes de la Valldigna</li>
+            <li>Telèfon: 111 111 111</li>
+        </ul>
+
+        <h2>Formació</h2>
+        <ol>
+            <li>ESO</li>
+            <li>Cicle XMR</li>
+        </ol>
+
+    </body>
+</html>
